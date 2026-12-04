@@ -1,7 +1,7 @@
 import './style.css';
 
 type TaskId = 'reference' | 'contact' | 'theme' | 'newsletter' | 'continue';
-type AgentId = 'claude-code' | 'codex' | 'cursor' | 'grok-bot';
+type AgentId = 'claude-code' | 'codex' | 'grok-build' | 'grok-bot';
 type AgentName = 'Claude Code' | 'Codex' | 'Antigravity';
 type Filter = 'all' | 'copy' | 'launch';
 type Task = { name: string; guide: string; outcome: string; agent: AgentId };
@@ -41,7 +41,7 @@ const tasks: Record<TaskId, Task> = {
 const agentNames: Record<AgentId, string> = {
   'claude-code': 'Claude Code',
   codex: 'Codex',
-  cursor: 'Grok Build',
+  'grok-build': 'Grok Build',
   'grok-bot': 'Grok Bot',
 };
 const promptFor = (id: TaskId): string =>
