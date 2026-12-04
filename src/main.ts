@@ -41,7 +41,7 @@ const tasks: Record<TaskId, Task> = {
 const agentNames: Record<AgentId, string> = {
   'claude-code': 'Claude Code',
   codex: 'Codex',
-  cursor: 'Cursor',
+  cursor: 'Grok Build',
   'grok-bot': 'Grok Bot',
 };
 const promptFor = (id: TaskId): string =>

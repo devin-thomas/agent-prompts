@@ -11,7 +11,7 @@ Keep changes scoped. Format maintained source with `npm run format`. Do not comm
 Check a fresh production build with `npm run preview`:
 
 1. At 320 × 667, 390 × 844, 768 × 1024, and 1440 × 1000 CSS pixels, check for clipping, horizontal scroll, unreadable text, and missing artwork. The opening phone screen should show the shared prompt action, product marks, and names together.
-2. Copy each task and compare the clipboard with the inspection dialog. Retrieve each guide. Verify the Cursor link encodes the same contact-form prompt. Opening a draft is the supported outcome; actual agent execution is outside this site.
+2. Copy each task and compare the clipboard with the inspection dialog. Retrieve each guide. Verify the Grok Build link encodes the same contact-form prompt. Opening a draft is the supported outcome; actual agent execution is outside this site.
 3. Deny clipboard access and check selectable-text recovery. Repeated share failures should reuse a single recovery dialog.
 4. Exercise every filter and agent choice. Open all dialogs and use Tab, arrow keys, Enter, and Escape. Check focus return, empty search results, and status announcements.
 5. Check reduced motion and an actual Dark Reader extension transformation. Inspect the light gallery controls, product marks, continuation example, and open dialogs. A dark site alone does not prove extension compatibility.

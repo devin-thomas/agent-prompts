@@ -13,14 +13,14 @@ Agent Prompts shows seven ways to add a coding agent prompt to a website. Each e
 | Contextual prompt     | A prompt beside the work it relates to.                          |
 | Command palette       | Searchable tasks with keyboard navigation.                       |
 | Linked guide          | One sentence pointing to a complete guide.                       |
-| Open in agent         | A Cursor draft link with a copy fallback.                        |
+| Open in agent         | A Grok Build draft link with a copy fallback.                    |
 | Continue this project | Resume from a verified project handoff, then leave the next one. |
 
 The continuation example works with project records already available to the agent. It does not require an account or a particular agent tool. See its [public guide](public/guides/continue-project.md) and [fictional handoff example](public/examples/project-handoff.md).
 
 ## Product artwork
 
-The examples use nine distinct product marks: ChatGPT, Claude, Gemini, Claude Code, Codex, Cursor, Antigravity, Grok Bot, and Grok. The logo comparison lets you switch between original, black, and white SVG variants. Some products have monochrome originals. Choosing a logo treatment changes only the artwork preview, not a copied task or its destination.
+The examples use nine distinct product marks: ChatGPT, Claude, Gemini, Claude Code, Codex, Grok Build (formerly Cursor), Antigravity, Grok Bot, and Grok. The logo comparison lets you switch between original, black, and white SVG variants. Some products have monochrome originals. Choosing a logo treatment changes only the artwork preview, not a copied task or its destination.
 
 Give the tool access to the project before using a task prompt. A logo identifies the intended tool; it does not establish a connection or grant access.
 
@@ -54,7 +54,7 @@ npm run preview
 
 ## Behavior and limits
 
-Copy actions write plain text to your clipboard. If the clipboard is unavailable, the site presents selectable text. The Cursor action opens a draft; it does not execute a task. The form inside the contextual example is an illustration, not a signup form. No example submits personal information or runs an agent.
+Copy actions write plain text to your clipboard. If the clipboard is unavailable, the site presents selectable text. The Grok Build action opens a draft; it does not execute a task. The form inside the contextual example is an illustration, not a signup form. No example submits personal information or runs an agent.
 
 The references show clipboard samples collected from public sites on a stated date. Agent Prompts is an independent project and is not endorsed by the referenced providers.
 
